@@ -1,0 +1,26 @@
+# ==========================================================
+# Cloudflare Pages SPA Routing & Protected Asset Pass-through
+# Domain: https://aditanar-alumni.pages.dev
+# ==========================================================
+
+# Explicit static asset pass-through routes (Ensure crawlers & browsers get direct file with HTTP 200)
+/og-preview.png /og-preview.png 200
+/og-preview-square.png /og-preview-square.png 200
+/og-preview.jpg /og-preview.jpg 200
+/og-preview-square.jpg /og-preview-square.jpg 200
+/icons/* /icons/:splat 200
+/manifest.json /manifest.json 200
+/manifest.webmanifest /manifest.webmanifest 200
+/sw.js /sw.js 200
+/style.css /style.css 200
+/app.js /app.js 200
+/pwa.js /pwa.js 200
+/ACAS_Database_Google_Sheets_Refresh_Macro.js /ACAS_Database_Google_Sheets_Refresh_Macro.js 200
+
+# Direct Live Cloud Google Sheets Redirections (ACAS_Database in Google Drive)
+/ACAS_Database.xlsx https://docs.google.com/spreadsheets/d/1jX-CpVFP6660maBlTkZg7hzoGJG4NwjBRJb-8WmEwlI/edit 302
+/database https://docs.google.com/spreadsheets/d/1jX-CpVFP6660maBlTkZg7hzoGJG4NwjBRJb-8WmEwlI/edit 302
+/export https://docs.google.com/spreadsheets/d/1jX-CpVFP6660maBlTkZg7hzoGJG4NwjBRJb-8WmEwlI/export?format=xlsx 302
+
+# Universal Single Page Application (SPA) Fallback Route (All client navigation resolves to index.html)
+/* /index.html 200

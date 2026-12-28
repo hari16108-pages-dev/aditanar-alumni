@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json.schemastore.org/web-manifest-combined.json",
+  "id": "acas-alumni-network-tiruchendur",
+  "name": "Aditanar College Alumni Connect | ACAS Tiruchendur",
+  "short_name": "ACAS Alumni",
+  "description": "Official Alumni Portal of Aditanar College of Arts and Science, Tiruchendur (Affiliated to Manonmaniam Sundaranar University). Founded in 1965 by Thiru Si. Pa. Aditanar. Uniting 60+ batches of alumni across the globe.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0a2540",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "community",
+    "social"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Register as Alumni",
+      "short_name": "Register",
+      "description": "Enroll in the Aditanar College Alumni Directory",
+      "url": "./index.html#register-section",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Search Directory",
+      "short_name": "Directory",
+      "description": "Find college mates across 60+ batches",
+      "url": "./index.html#directory",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Universal Conference & Chat",
+      "short_name": "Conference",
+      "description": "Join live alumni meeting & batch channels",
+      "url": "./index.html#conference-chat",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Chronicle of Batches",
+      "short_name": "Batches",
+      "description": "Milestones from 1965 to 2026+",
+      "url": "./index.html#batches",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "og-preview.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Aditanar College Alumni Connect - Desktop View"
+    },
+    {
+      "src": "og-preview-square.png",
+      "sizes": "600x600",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Aditanar College Alumni Connect - Mobile App View"
+    }
+  ]
+}
